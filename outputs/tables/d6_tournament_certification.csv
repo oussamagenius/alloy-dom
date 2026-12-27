@@ -1,0 +1,10 @@
+cohort,n,rule,n_models,n_pairs,n_edges_naive,n_edges_pac_sample,n_hasse_pac,survival_pac_pct,n_edges_im_holm,survival_im_holm_pct,valid_strict_partial_order,transitive_violations,valid_strict_partial_order_im_holm,transitive_violations_im_holm
+ISIC2018,1150,brier,4,6,6,4,4,66.7,4,66.7,True,0,True,0
+ISIC2018,1150,cost,4,6,6,4,4,66.7,4,66.7,True,0,True,0
+ISIC2018,1150,integrated_cost,4,6,6,4,4,66.7,4,66.7,True,0,True,0
+IARC_150,150,brier,10,45,45,14,11,31.1,1,2.2,True,0,True,0
+IARC_150,150,cost,10,45,44,31,13,68.9,0,0.0,True,0,True,0
+IARC_150,150,integrated_cost,10,45,45,24,17,53.3,0,0.0,True,0,True,0
+BUET_766,766,brier,10,45,45,6,6,13.3,6,13.3,True,0,True,0
+BUET_766,766,cost,10,45,44,0,0,0.0,0,0.0,True,0,True,0
+BUET_766,766,integrated_cost,10,45,45,0,0,0.0,0,0.0,True,0,True,0

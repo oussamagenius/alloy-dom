@@ -1,0 +1,84 @@
+# Master Reproducibility Configuration — AlloyDom
+project:
+  name: "alloy-dom"
+  version: "1.0.0"
+  seed_global: 20261225
+  # Override via the ALLOY_DOM_DATA_DIR environment variable
+  data_dir: "data"
+
+statistical:
+  delta: 0.05
+  p_thresh_cost: 0.20
+  dca_range: [0.05, 0.40]
+  eps_clip_logloss: 1.0e-4
+  rules_all: ["brier", "logloss", "spherical", "cost", "integrated_cost"]
+  rules_audit: ["brier", "logloss", "cost", "integrated_cost"]
+
+d1_exactness_runtime:
+  seed: 20261225
+  n_instances: 30
+  n_sizes: [40, 80, 120]
+  runtime_n_grid: [500, 2000, 10000, 50000, 100000]
+  runtime_repeats: 15
+
+d2_synthetic_incorporation:
+  seed: 14002
+  n_sample: 1000
+  n_reps: 1000
+  n_boot: 250
+  rho_grid: [0.0, 0.3, 0.6, 0.9, 1.0]
+  regimes: ["equipoise", "distant_prereg"]
+  bias_check_n: 200000
+
+d3_iarc_double_ref:
+  seed: 14003
+  n_boot: 300
+  n_split_reps: 50
+  swede_cutoff: 5.0
+  rules: ["brier", "logloss", "cost", "integrated_cost"]
+
+d4_semisynth_oracle:
+  seed: 14004
+  n_reps: 200
+  n_boot: 150
+  noise_levels: [0.02, 0.05, 0.10]
+  regimes: ["independent", "difficulty_correlated", "incorporation_biased", "asymmetric_fp_fn"]
+
+d5_real_5cohorts:
+  seed: 14005
+  n_boot: 500
+  frontier_grid_points: 25
+  ham_rates:
+    histo: [0.0, 0.0]
+    follow_up: [0.015, 0.0]
+    confocal: [0.05, 0.0]
+    consensus: [0.08, 0.0]
+  ham_tier_weights:
+    histo: [0.0, 0.0]
+    follow_up: [0.1875, 0.0]
+    confocal: [0.625, 0.0]
+    consensus: [1.0, 0.0]
+  pad_rates:
+    histo: [0.0, 0.0]
+    clinical: [0.05, 0.0]
+  pad_tier_weights:
+    histo: [0.0, 0.0]
+    clinical: [1.0, 0.0]
+  iarc_buet_audit_counts:
+    histo: [0.0, 0.0]
+    swede_only: [[0, 20], [19, 67]]
+    swede: [[0, 20], [19, 67]]
+  iarc_buet_tier_weights:
+    histo: [0.0, 0.0]
+    swede_only: [0.2, 1.0]
+    swede: [0.2, 1.0]
+
+d6_tournament:
+  seed: 14006
+  n_boot: 400
+  rules: ["brier", "cost", "integrated_cost"]
+
+figures:
+  font_family: "DejaVu Sans"
+  dpi_png: 300
+  formats: ["pdf", "png"]

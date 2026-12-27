@@ -1,0 +1,2 @@
+n_reps,n_sample,r_fn_consensus,q_star,emp_rate_500k,mu_boundary_true,mu_hi_large_sample,boundary_gap,cov_naive_pct,cov_plugin_bounds_pct,cov_im_pct,cov_alloy_pac_pct
+1000,1000,0.1,0.67108,0.1,0.020711,0.020711,0.0,1.1,47.4,95.3,94.8

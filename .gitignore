@@ -1,0 +1,44 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Demo & temporary outputs
+alloy_dom_demo_output/
+outputs_demo_check/
+alloy_demo_ci/
+
+# Local drafts, manuscripts, scratch scripts, and non-release outputs
+manuscript*/
+alloy_dom.py
+run_*.py
+scripts/_*.py
+scripts/build_*.py
+scripts/generate_*_figures.py
+outputs/*
+!outputs/tables/
+!outputs/figures/
+!outputs/campaign_summary.json
+!outputs/manifest_hashes.json
+
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

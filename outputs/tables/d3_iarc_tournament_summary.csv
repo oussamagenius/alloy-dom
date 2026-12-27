@@ -1,0 +1,5 @@
+rule,n_models,n_pairs,n_reversals_swede_vs_biopsy,n_edges_pac_certified,n_hasse_cover_edges,pac_contain_oracle_pct,pac_false_certs,valid_strict_partial_order
+brier,10,45,15,0,0,100.0,0,True
+logloss,10,45,8,0,0,100.0,0,True
+cost,10,45,1,0,0,100.0,0,True
+integrated_cost,10,45,7,0,0,100.0,0,True

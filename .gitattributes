@@ -1,0 +1,18 @@
+# Consistent LF line endings for source code, docs, and workflows across OSes
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Preserve exact bytes (zero EOL conversion) for SHA-256 hash-locked artifacts
+# Note: later rules override earlier rules in .gitattributes
+configs/campaign_config.yaml -text -eol
+THEORY_PROOFS.md -text -eol
+PROTOCOL_ADDENDUM.md -text -eol
+outputs/tables/*.csv -text -eol
+outputs/manifest_hashes.json -text -eol
+outputs/figures/*.pdf binary
+outputs/figures/*.png binary

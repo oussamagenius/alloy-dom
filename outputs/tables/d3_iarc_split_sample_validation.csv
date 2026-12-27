@@ -1,0 +1,5 @@
+rule,n_splits,n_oos_evals,n_oos_reversals,pac_oos_contain_pct,pac_oos_false_certs,pac_oos_certified_edges,rg_oos_contain_pct,rg_oos_false_certs
+brier,50,2250,700,100.0,0,0,94.13,7
+logloss,50,2250,486,100.0,0,0,95.87,2
+cost,50,2250,132,100.0,0,0,99.91,0
+integrated_cost,50,2250,326,100.0,0,0,99.64,1

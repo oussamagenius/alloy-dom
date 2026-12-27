@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alloy-dom"
+version = "1.0.0"
+description = "Exact O(n log n) paired model-dominance bounds, breakdown frontiers, and certified tournament DAGs under multi-tier imperfect clinical reference standards"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "Licence.txt"]
+requires-python = ">=3.10"
+authors = [
+    {name = "Oussama El Garrai", email = "elgarrai.oussama@ucd.ac.ma"},
+    {name = "Othmane El Meslouhi", email = "o.elmeslouhi@uca.ma"},
+    {name = "Karim Abouelmehdi", email = "abouelmehdi.k@ucd.ac.ma"},
+]
+keywords = [
+    "partial-identification",
+    "imperfect-reference-standard",
+    "alloyed-gold-standard",
+    "incorporation-bias",
+    "proper-scoring-rules",
+    "model-comparison",
+    "biostatistics",
+    "TRIPOD+AI",
+    "STARD",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/oussamagenius/alloy-dom"
+Repository = "https://github.com/oussamagenius/alloy-dom"
+Documentation = "https://github.com/oussamagenius/alloy-dom/tree/main/docs"
+Issues = "https://github.com/oussamagenius/alloy-dom/issues"
+
+[project.scripts]
+alloy-dom-audit = "alloy_dom.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

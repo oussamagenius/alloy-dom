@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use AlloyDom in your research, please cite the software using the metadata below."
+title: "AlloyDom: Exact O(n log n) Paired Dominance Auditing Under Multi-Tier Imperfect Reference Standards"
+version: 1.0.0
+date-released: 2026-12-27
+license: MIT
+type: software
+repository-code: "https://github.com/oussamagenius/alloy-dom"
+abstract: >-
+  AlloyDom is an open-source Python package for exact O(n log n) paired model
+  dominance certification, 2D breakdown frontiers, incorporation-bias diagnostics,
+  and zero-multiplicity Hasse DAG tournaments under multi-tier imperfect clinical
+  reference standards without assuming conditional independence.
+keywords:
+  - partial identification
+  - alloyed gold standard
+  - incorporation bias
+  - proper scoring rules
+  - clinical AI evaluation
+  - TRIPOD+AI
+  - STARD
+authors:
+  - family-names: El Garrai
+    given-names: Oussama
+    email: elgarrai.oussama@ucd.ac.ma
+    orcid: "https://orcid.org/0009-0004-1653-6472"
+    affiliation: "ELITES Laboratory, Faculty of Sciences, Chouaib Doukkali University, 24000 El Jadida, Morocco"
+  - family-names: El Meslouhi
+    given-names: Othmane
+    email: o.elmeslouhi@uca.ma
+    orcid: "https://orcid.org/0009-0003-2421-3959"
+    affiliation: "LMPEQ Laboratory, National School of Applied Sciences (ENSA Safi), Cadi Ayyad University, 46000 Safi, Morocco"
+  - family-names: Abouelmehdi
+    given-names: Karim
+    email: abouelmehdi.k@ucd.ac.ma
+    orcid: "https://orcid.org/0009-0007-8904-8762"
+    affiliation: "ELITES Laboratory, Faculty of Sciences, Chouaib Doukkali University, 24000 El Jadida, Morocco"
